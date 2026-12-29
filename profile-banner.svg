@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Kristoffer Karlsson, Web Developer – UX &amp; UI" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Kristoffer Karlsson, Web Developer, UX &amp; UI" shape-rendering="crispEdges">
 <style>.g{animation:g 3s steps(2) infinite}.s{animation:g 4s steps(3) infinite}.b{animation:b 26s linear infinite}@keyframes g{50%{opacity:.15}}@keyframes b{from{transform:translateX(-160px)}to{transform:translateX(1240px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.b{opacity:0}}</style>
 <rect y="0" width="1200" height="42" fill="#2b2a55"/>
 <rect y="42" width="1200" height="42" fill="#4a3a72"/>
@@ -343,4 +343,4 @@
 <rect x="60" y="348" width="6" height="6" fill="#5c3a60"/>
 <rect x="66" y="348" width="342" height="6" fill="#261c3a"/>
 <rect x="60" y="354" width="348" height="6" fill="#261c3a"/>
-<g fill="#fff3d0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><text x="436" y="112" font-size="58" font-weight="700">Kristoffer Karlsson</text><text x="438" y="160" font-size="30">Web Developer – UX &amp; UI</text></g></svg>
+<g fill="#fff3d0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><text x="436" y="108" font-size="58" font-weight="700">Kristoffer Karlsson</text><text x="438" y="170" font-size="44">Web Developer, UX &amp; UI</text></g></svg>
