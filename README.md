@@ -1,4 +1,4 @@
-<img src="./banderoll.svg" width="100%" alt="Pixel art of Kristoffer in a cap, in front of a sunset over the sea. I build websites in WordPress and Astro." />
+<img src="./banderoll.svg" width="100%" alt="Pixel art of Kristoffer in a cap, in front of a sunset over the sea." />
 
 Hi! Kristoffer here.
 
