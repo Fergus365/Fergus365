@@ -5,5 +5,5 @@ Hi! Kristoffer here.
 I build websites, mostly in WordPress and lately some in Astro. Ideally it should be simple and just work.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=wordpress,php,js,html,css,astro,nodejs,cloudflare&perline=8" alt="WordPress, PHP, JavaScript, HTML, CSS, Astro, Node.js and Cloudflare" />
+  <img src="./tools.svg" width="496" alt="WordPress, WooCommerce, Elementor, PHP, HTML, CSS, JavaScript, TypeScript, React, Vite, Astro, Three.js, Node.js, Git, Figma, Cloudflare, Google Analytics and Google Search Console" />
 </p>
