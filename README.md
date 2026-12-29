@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Kristoffer Karlsson, Web Developer – UX &amp; UI. Pixel art of Kristoffer in a cap, in front of a sunset over the sea." />
+<img src="./profile-banner.svg" width="100%" alt="Kristoffer Karlsson, Web Developer – UX &amp; UI. Pixel art of Kristoffer in a cap, in front of a sunset over the sea." />
 
 Hi! Kristoffer here.
 
